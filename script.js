@@ -16,5 +16,5 @@ function nextMsg(){
 }
 
 function forgive(){
-    alert("thanks 😭❤️ enime una hurt pannam erukaa try pannura.");
+    alert("thanks 😭❤️ enime una hurt pannama erukaa try pannura dii.");
 }
